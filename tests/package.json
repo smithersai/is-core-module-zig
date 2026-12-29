@@ -1,0 +1,8 @@
+{
+  "name": "core-module-comparison",
+  "private": true,
+  "dependencies": {
+    "core218": "npm:is-core-module@2.18.0",
+    "core219": "npm:is-core-module@2.19.0"
+  }
+}

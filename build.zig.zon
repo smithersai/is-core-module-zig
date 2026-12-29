@@ -1,0 +1,7 @@
+.{
+    .name = .is_core_module,
+    .version = "0.1.0",
+    .minimum_zig_version = "0.17.1",
+    .fingerprint = 0x7d1e2804ad54238f,
+    .paths = .{ "build.zig", "build.zig.zon", "src", "tests", "LICENSE", "LICENSE.is-core-module", "README.md", "CHANGELOG.md" },
+}
